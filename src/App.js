@@ -12,6 +12,11 @@ import PrimeSieve from './puzzles/PrimeSieve';
 import NimGame from './puzzles/NimGame';
 import CollatzConjecture from './puzzles/CollatzConjecture';
 import LightsOut from './puzzles/LightsOut';
+import MathMind from './puzzles/MathMind';
+import CountdownNumbers from './puzzles/CountdownNumbers';
+import Nonogram from './puzzles/Nonogram';
+import NumberMaze from './puzzles/NumberMaze';
+import CaesarCipher from './puzzles/CaesarCipher';
 
 const PUZZLES = [
   {
@@ -122,6 +127,51 @@ const PUZZLES = [
     category: 'Binary Logic',
     accent: 'linear-gradient(135deg,#ffd700,#ff6584)',
   },
+  {
+    id: 'mathmind',
+    icon: '🧠',
+    title: 'MathMind',
+    desc: 'Crack a secret 4-digit code using bull & cow clues. 🐂 = right digit, right spot. 🐄 = right digit, wrong spot. Can you deduce it before your guesses run out?',
+    difficulty: 'medium',
+    category: 'Deduction',
+    accent: 'linear-gradient(135deg,#6c63ff,#fc5c65)',
+  },
+  {
+    id: 'countdown',
+    icon: '🎯',
+    title: 'Countdown Numbers',
+    desc: 'Combine 6 numbers using +, −, ×, ÷ (whole numbers only) to hit a 3-digit target. As seen on the UK TV show Countdown. Needs arithmetic intuition!',
+    difficulty: 'hard',
+    category: 'Arithmetic',
+    accent: 'linear-gradient(135deg,#fc5c65,#4facfe)',
+  },
+  {
+    id: 'nonogram',
+    icon: '🖼️',
+    title: 'Nonogram',
+    desc: 'Fill a 5×5 grid using row and column number clues to reveal a hidden pixel picture. Also called Picross or Paint-by-Numbers. Pure logical deduction — no guessing needed.',
+    difficulty: 'medium',
+    category: 'Logic',
+    accent: 'linear-gradient(135deg,#43e97b,#6c63ff)',
+  },
+  {
+    id: 'numbermaze',
+    icon: '🗺️',
+    title: 'Number Maze',
+    desc: 'Navigate a 5×5 grid moving only right or down. Collect numbers along your path so the total equals the target sum exactly. Plan ahead — every step counts.',
+    difficulty: 'medium',
+    category: 'Arithmetic',
+    accent: 'linear-gradient(135deg,#38f9d7,#f7b731)',
+  },
+  {
+    id: 'caesar',
+    icon: '🔐',
+    title: 'Caesar Cipher',
+    desc: 'A famous quote is encrypted by shifting every letter by a secret amount. Slide the decoder to find the key and reveal the hidden message. Learn frequency analysis!',
+    difficulty: 'easy',
+    category: 'Cryptography',
+    accent: 'linear-gradient(135deg,#f7b731,#6c63ff)',
+  },
 ];
 
 const DIFF_BADGE = { easy: 'badge-easy', medium: 'badge-medium', hard: 'badge-hard' };
@@ -212,6 +262,11 @@ function PuzzlePage({ puzzle, onBack }) {
     nim: NimGame,
     collatz: CollatzConjecture,
     lights: LightsOut,
+    mathmind: MathMind,
+    countdown: CountdownNumbers,
+    nonogram: Nonogram,
+    numbermaze: NumberMaze,
+    caesar: CaesarCipher,
   }[puzzle.id];
 
   return (
