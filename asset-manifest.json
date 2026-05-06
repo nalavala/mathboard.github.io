@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/mathboard.github.io/static/css/main.15e5a5db.css",
-    "main.js": "/mathboard.github.io/static/js/main.b02f7499.js",
+    "main.js": "/mathboard.github.io/static/js/main.3a636475.js",
     "static/js/453.8fb469e3.chunk.js": "/mathboard.github.io/static/js/453.8fb469e3.chunk.js",
     "index.html": "/mathboard.github.io/index.html",
     "main.15e5a5db.css.map": "/mathboard.github.io/static/css/main.15e5a5db.css.map",
-    "main.b02f7499.js.map": "/mathboard.github.io/static/js/main.b02f7499.js.map",
+    "main.3a636475.js.map": "/mathboard.github.io/static/js/main.3a636475.js.map",
     "453.8fb469e3.chunk.js.map": "/mathboard.github.io/static/js/453.8fb469e3.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.15e5a5db.css",
-    "static/js/main.b02f7499.js"
+    "static/js/main.3a636475.js"
   ]
 }
